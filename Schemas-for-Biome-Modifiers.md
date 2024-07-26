@@ -371,4 +371,4 @@ This biome modifier changes whether target biomes has precipitation or not.
 
 | Field | Type | Default | Range |
 |-------|------|---------|-------|
-| temperature_modifier | boolean | (N/A) | none / frozen |
+| temperature_modifier | string | (N/A) | none / frozen |
